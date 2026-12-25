@@ -22,4 +22,4 @@ A simple Student Management System developed using Python.
 4. Follow the menu options.
 
 ## Author
-Vijay
+koduru krishna kalyani
